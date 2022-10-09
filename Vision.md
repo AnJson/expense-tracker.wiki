@@ -11,9 +11,13 @@ The target group is all people in Sweden that has to deal with expenses. It can 
 
 ### Features 
 
-...
+Expense-tracker is a user-based webapplication where you register for an account and save your expenses per day.
+
+Custom categories can be added to customize the expenses to fit the users needs.
+
+An overview of the expenses is visualized in charts sorted by categories. The visualization covers a weeks, a months or a years expenses.
 
 
 ### Technique
 
-Expense-tracker is a vanilla javascript, html and css webapplication.
+Expense-tracker is a vanilla javascript, html and css webapplication. The javascript code follows an object oriented architecture.
