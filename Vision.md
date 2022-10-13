@@ -15,7 +15,7 @@ Expense-tracker is a user-based webapplication where you register for an account
 
 Custom categories can be added to customize the expenses to fit the users needs.
 
-An overview of the expenses is visualized in charts sorted by categories. The visualization covers a weeks, a months or a years expenses.
+An overview of the expenses is visualized in charts sorted by categories. The visualization covers expenses during a week, a month or a year.
 
 
 ### Technique
