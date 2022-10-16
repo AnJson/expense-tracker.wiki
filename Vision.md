@@ -5,7 +5,7 @@ Expense-tracker helps families to keep track of their expenses by illustrating e
 
 ### Target group
 
-- Swedish housholds.
+- Swedish households.
 
 The target group is all people in Sweden that has to deal with expenses. It can be a 16 year old student living in a student home, a family of four living in a house on the countryside. Actually as mentioned before, expense-tracker is for everyone that has to deal with expenses. 
 
